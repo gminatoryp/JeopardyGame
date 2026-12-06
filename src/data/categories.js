@@ -6,11 +6,11 @@ const CATEGORIES = [
   {
     title: "1 Timothy",
     clues: [
-      { value: 100, question: "The young pastor Paul wrote this letter to", answer: "Who is Timothy (1:2)?" },
-      { value: 200, question: "Paul calls himself the 'chief' of these, whom Christ came to save", answer: "What are sinners (1:15)?" },
-      { value: 300, question: "There is one of these between God and men, the man Christ Jesus", answer: "What is a mediator (2:5)?" },
-      { value: 400, question: "Paul says the love of this is the root of all kinds of evil", answer: "What is money (6:10)?" },
-      { value: 500, question: "Paul tells Timothy, 'Let no one despise your ___'", answer: "What is youth (4:12)?" },
+      { value: 100, question: "The young pastor Paul wrote this letter to", answer: "Who is Timothy (1 Timothy 1:2, ESV)?" },
+      { value: 200, question: "Paul calls himself the 'foremost' of these, whom Christ came to save", answer: "What are sinners (1 Timothy 1:15, ESV)?" },
+      { value: 300, question: "There is one of these between God and men, the man Christ Jesus", answer: "What is a mediator (1 Timothy 2:5, ESV)?" },
+      { value: 400, question: "Paul says the love of this is a root of all kinds of evils", answer: "What is money (1 Timothy 6:10, ESV)?" },
+      { value: 500, question: "Paul tells Timothy, 'Let no one despise you for your ___'", answer: "What is youth (1 Timothy 4:12, ESV)?" },
     ],
   },
   {
@@ -49,7 +49,7 @@ const CATEGORIES = [
       { value: 100, question: "The largest animal that has ever lived", answer: "What is the blue whale?" },
       { value: 200, question: "A group of lions is called this", answer: "What is a pride?" },
       { value: 300, question: "The only mammal capable of true flight", answer: "What is the bat?" },
-      { value: 400, question: "The animal that spoke to Balaam", answer: "What is a donkey (Numbers 22:28)?" },
+      { value: 400, question: "The animal that spoke to Balaam", answer: "What is a donkey (Numbers 22:28, ESV)?" },
       { value: 500, question: "Number of hearts an octopus has", answer: "What is 3?" },
     ],
   },
