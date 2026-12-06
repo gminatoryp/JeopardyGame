@@ -1,240 +1,200 @@
 {
   "categories": [
     {
-      "name": "Miracles of John",
+      "name": "1 Timothy",
       "questions": [
         {
           "points": 100,
-          "question": "First miracle recorded",
-          "answer": "What is Jesus turning water to wine John 2:1-11",
+          "question": "The young pastor Paul wrote this letter to",
+          "answer": "Who is Timothy (1:2)",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 200,
-          "question": "Only miracle recorded in all 4 gospels",
-          "answer": "What is feeding of the 5000",
+          "question": "Paul calls himself the 'chief' of these, whom Christ came to save",
+          "answer": "What are sinners (1:15)",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 300,
-          "question": "The term most commonly to refer to miracles in John",
-          "answer": "What is 'sign' (2:11, 3:2, 4:54; 6:14; 7:31)",
+          "question": "There is one of these between God and men, the man Christ Jesus",
+          "answer": "What is a mediator (2:5)",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 400,
-          "question": "The miracle that Jesus did on Himself",
-          "answer": "What is walking on water (6:16-21)",
+          "question": "Paul says the love of this is the root of all kinds of evil",
+          "answer": "What is money (6:10)",
           "isDailyDouble": true,
           "videoUrl": ""
         },
         {
           "points": 500,
-          "question": "The one of the two miracles that Jesus performed only by speaking",
-          "answer": "What are the Official's son's healing (4:50) & Paralytic healing (5:8)",
+          "question": "Paul tells Timothy, 'Let no one despise your ___'",
+          "answer": "What is youth (4:12)",
           "isDailyDouble": false,
           "videoUrl": ""
         }
       ]
     },
     {
-      "name": "People of John",
+      "name": "Sports",
       "questions": [
         {
           "points": 100,
-          "question": "Jesus told him he needed to be 'born again'",
-          "answer": "Who is Nicodemus (3:1-15)",
+          "question": "Number of players a baseball team has on the field on defense",
+          "answer": "What is 9",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 200,
-          "question": "The first disciple called to follow Him in John",
-          "answer": "Who is Andrew (1:40)",
+          "question": "The sport played at Wimbledon",
+          "answer": "What is tennis",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 300,
-          "question": "How much 'leftover' was gathered after the Feeding of the 5000",
-          "answer": "What is 12 baskets (6:13)",
+          "question": "A score of three goals by one player in hockey or soccer",
+          "answer": "What is a hat trick",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 400,
-          "question": "The person Philip found after Jesus found him",
-          "answer": "Who is Nathaniel (1:45) ",
+          "question": "The only major U.S. sports trophy named the Lombardi Trophy is awarded in this game",
+          "answer": "What is the Super Bowl",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 500,
-          "question": "The first person Jesus reveals to that He is the Messiah",
-          "answer": "Who is the Samaritan woman (4:1-26)",
+          "question": "Olympian Eric Liddell refused to run this event on a Sunday in 1924",
+          "answer": "What is the 100-meter dash",
           "isDailyDouble": false,
           "videoUrl": ""
         }
       ]
     },
     {
-      "name": "John General Information",
+      "name": "Music",
       "questions": [
         {
           "points": 100,
-          "question": "How Jesus is most commonly presented in John",
-          "answer": "What is diety (20:31)",
+          "question": "Number of lines on a musical staff",
+          "answer": "What is 5",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 200,
-          "question": "The approximate date of the writing John's gospel",
-          "answer": "What is approximately 80 - 90 A.D.",
+          "question": "Instrument with 88 keys",
+          "answer": "What is the piano",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 300,
-          "question": "The number of 'I AM' statements in John",
-          "answer": "What are 7 (bread, light, door, good shepherd, resurrection, way/truth/life, vine)",
+          "question": "Composer who wrote 'Messiah,' including the 'Hallelujah' chorus",
+          "answer": "Who is George Frideric Handel",
+          "isDailyDouble": false,
+          "videoUrl": ""
+        },
+        {
+          "points": 400,
+          "question": "The former slave trader who wrote 'Amazing Grace'",
+          "answer": "Who is John Newton",
+          "isDailyDouble": false,
+          "videoUrl": ""
+        },
+        {
+          "points": 500,
+          "question": "Musical term meaning to play gradually louder",
+          "answer": "What is crescendo",
+          "isDailyDouble": false,
+          "videoUrl": ""
+        }
+      ]
+    },
+    {
+      "name": "World Geography",
+      "questions": [
+        {
+          "points": 100,
+          "question": "The largest ocean on Earth",
+          "answer": "What is the Pacific Ocean",
+          "isDailyDouble": false,
+          "videoUrl": ""
+        },
+        {
+          "points": 200,
+          "question": "The longest river in the world, flowing through Egypt",
+          "answer": "What is the Nile",
+          "isDailyDouble": false,
+          "videoUrl": ""
+        },
+        {
+          "points": 300,
+          "question": "The continent with the most countries",
+          "answer": "What is Africa",
           "isDailyDouble": true,
           "videoUrl": ""
         },
         {
           "points": 400,
-          "question": "The most frequently mentioned region in John 1 to 8",
-          "answer": "What is Galilee (1:42;2:1,11;4:3;4:43,45-47,54; 6:1; 7:1,9,41,52)",
+          "question": "The capital city of Australia",
+          "answer": "What is Canberra",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 500,
-          "question": "The most common term people called Jesus in John 1 to 8",
-          "answer": "What is 'Rabbi' (1:38,49;3:2,4:31;6:25)",
+          "question": "The lowest point on land, bordering Israel and Jordan",
+          "answer": "What is the Dead Sea",
           "isDailyDouble": false,
           "videoUrl": ""
         }
       ]
     },
     {
-      "name": "Anything",
+      "name": "Animals",
       "questions": [
         {
           "points": 100,
-          "question": "This is the #1 movie from 2025 on Netflix",
-          "answer": "What is Kpop Demon Hungers (482 million views July - December)",
+          "question": "The largest animal that has ever lived",
+          "answer": "What is the blue whale",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 200,
-          "question": "This Italian fashion designer died in 2025 and was origionally going to study medicine. I loved wearing his suit.",
-          "answer": "Who is Giorgio Armani",
+          "question": "A group of lions is called this",
+          "answer": "What is a pride",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 300,
-          "question": "The #1 selling Christian book, not the Bible, of all time.",
-          "answer": "What is Pilgrim's Progress (~250 million)",
+          "question": "The only mammal capable of true flight",
+          "answer": "What is the bat",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 400,
-          "question": "The only food that never goes bad",
-          "answer": "What is honey",
-          "isDailyDouble": true,
-          "videoUrl": ""
-        },
-        {
-          "points": 500,
-          "question": "The approximate number of evangelical Christians in China",
-          "answer": "What is about 110 (Asia Harvest) and 160 (Fenggan Yang) with the majority believing in Inerrancy. ",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        }
-      ]
-    },
-    {
-      "name": "General Bible",
-      "questions": [
-        {
-          "points": 100,
-          "question": "The number of books in the Bible",
-          "answer": "What is 66",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        },
-        {
-          "points": 200,
-          "question": "The definition of the word gospel",
-          "answer": "What is good news",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        },
-        {
-          "points": 300,
-          "question": "This is the longest parable in the Bible. We all need to 'return' to it often.",
-          "answer": "What is the Prodigal Son (Luke 15)",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        },
-        {
-          "points": 400,
-          "question": "The number of disciples that wrote a book in the Bible",
-          "answer": "What is 4 (Matthew, John, Peter, James)",
+          "question": "The animal that spoke to Balaam",
+          "answer": "What is a donkey (Numbers 22:28)",
           "isDailyDouble": false,
           "videoUrl": ""
         },
         {
           "points": 500,
-          "question": "The most common phrase in the Bible",
-          "answer": "What is 'Do not be afraid' / 'Do no fear' or it's derivative",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        }
-      ]
-    },
-    {
-      "name": "IBC History",
-      "questions": [
-        {
-          "points": 100,
-          "question": "How many years IBC has existed",
-          "answer": "What is 30",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        },
-        {
-          "points": 200,
-          "question": "All the seminaries our pastors graduated from",
-          "answer": "What is one (Master's seminary)",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        },
-        {
-          "points": 300,
-          "question": "The number of locations IBC has been at",
-          "answer": "What are 6 (New door LA. Red cross. Pacific. Olympic Collection (WLA). Adventist. VKCPC)",
-          "isDailyDouble": false,
-          "videoUrl": ""
-        },
-        {
-          "points": 400,
-          "question": "The missionaries IBC supports.",
-          "answer": "Who are two: Ray Kwan. Hal & Amy",
-          "isDailyDouble": true,
-          "videoUrl": ""
-        },
-        {
-          "points": 500,
-          "question": "Someone who has taught at IBC that held a doctorate",
-          "answer": "Who is Nam Park, Doug Bookman, Bruce Ware, Donal Whitney. Stuart Scott",
+          "question": "Number of hearts an octopus has",
+          "answer": "What is 3",
           "isDailyDouble": false,
           "videoUrl": ""
         }
